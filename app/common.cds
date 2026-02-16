@@ -101,8 +101,7 @@ annotate my.Authors with @(UI : {
   HeaderInfo : {
     TypeName       : '{i18n>Author}',
     TypeNamePlural : '{i18n>Authors}',
-    Title          : { Value: name },
-    Description    : { Value: dateOfBirth }
+    Title          : { Value: name }
   },
   Facets     : [{
     $Type  : 'UI.ReferenceFacet',
